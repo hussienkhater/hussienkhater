@@ -4,7 +4,7 @@
 
 <br>
 
-<a href="https://hussienkhater.surge.sh"><img src="https://img.shields.io/badge/Portfolio-hussienkhater.surge.sh-8b5cf6?style=for-the-badge&labelColor=0d1320" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/al-hussien-khater"><img src="https://img.shields.io/badge/LinkedIn-al--hussien--khater-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1320" alt="LinkedIn"></a> <a href="https://hussienkhater.surge.sh"><img src="https://img.shields.io/badge/Open_to_work-2ea44f?style=for-the-badge&labelColor=0d1320" alt="Open to work"></a>
+<a href="https://hussienkhater.surge.sh"><img src="https://github.com/user-attachments/assets/a1516b06-f1b8-4540-bb78-f21ec53bcd7c" height="28" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/al-hussien-khater"><img src="https://github.com/user-attachments/assets/c09b1140-174a-400d-8d41-9de73bcfcf14" height="28" alt="LinkedIn"></a> <a href="https://hussienkhater.surge.sh"><img src="https://github.com/user-attachments/assets/d844e3b9-ee93-428b-a204-6cbb00b90e73" height="28" alt="Open to work"></a>
 
 </div>
 
@@ -22,19 +22,19 @@ Computer Science graduate (2026), based in Qalyubia, Egypt. Open to Flutter role
 
 **Mobile**
 
-<img src="https://img.shields.io/badge/Flutter-1a2334?style=flat-square&logo=flutter&logoColor=54C5F8&labelColor=0d1320" alt="Flutter"> <img src="https://img.shields.io/badge/Dart-1a2334?style=flat-square&logo=dart&logoColor=0175C2&labelColor=0d1320" alt="Dart"> <img src="https://img.shields.io/badge/Android-1a2334?style=flat-square&logo=android&logoColor=3DDC84&labelColor=0d1320" alt="Android"> <img src="https://img.shields.io/badge/iOS-1a2334?style=flat-square&logo=apple&logoColor=eef2fa&labelColor=0d1320" alt="iOS">
+<img src="https://github.com/user-attachments/assets/42304e88-45fa-4fa8-b7ed-fa6a209f0809" width="274" alt="Flutter, Dart, Android, iOS">
 
 **Architecture and state**
 
-<img src="https://img.shields.io/badge/Bloc_/_Cubit-1a2334?style=flat-square&labelColor=0d1320" alt="Bloc and Cubit"> <img src="https://img.shields.io/badge/Clean_architecture-1a2334?style=flat-square&labelColor=0d1320" alt="Clean architecture"> <img src="https://img.shields.io/badge/MVVM-1a2334?style=flat-square&labelColor=0d1320" alt="MVVM"> <img src="https://img.shields.io/badge/Provider-1a2334?style=flat-square&labelColor=0d1320" alt="Provider"> <img src="https://img.shields.io/badge/get__it_+_injectable-1a2334?style=flat-square&labelColor=0d1320" alt="get_it and injectable"> <img src="https://img.shields.io/badge/go__router-1a2334?style=flat-square&labelColor=0d1320" alt="go_router">
+<img src="https://github.com/user-attachments/assets/ef1339c4-bc18-4aa5-aa1f-61de0ba1d58b" width="550" alt="Bloc and Cubit, clean architecture, MVVM, Provider, get_it and injectable, go_router">
 
 **Back end and data**
 
-<img src="https://img.shields.io/badge/Firebase-1a2334?style=flat-square&logo=firebase&logoColor=FFCA28&labelColor=0d1320" alt="Firebase"> <img src="https://img.shields.io/badge/Firestore-1a2334?style=flat-square&logo=firebase&logoColor=FFCA28&labelColor=0d1320" alt="Firestore"> <img src="https://img.shields.io/badge/Firebase_Auth-1a2334?style=flat-square&logo=firebase&logoColor=FFCA28&labelColor=0d1320" alt="Firebase Auth"> <img src="https://img.shields.io/badge/Cloud_Messaging-1a2334?style=flat-square&logo=firebase&logoColor=FFCA28&labelColor=0d1320" alt="Firebase Cloud Messaging"> <img src="https://img.shields.io/badge/REST_APIs-1a2334?style=flat-square&labelColor=0d1320" alt="REST APIs"> <img src="https://img.shields.io/badge/Dio-1a2334?style=flat-square&labelColor=0d1320" alt="Dio"> <img src="https://img.shields.io/badge/Isar-1a2334?style=flat-square&labelColor=0d1320" alt="Isar"> <img src="https://img.shields.io/badge/SharedPreferences-1a2334?style=flat-square&labelColor=0d1320" alt="SharedPreferences">
+<img src="https://github.com/user-attachments/assets/f069a43e-cdb3-42e0-93e4-2c416317067e" width="722" alt="Firebase, Firestore, Firebase Auth, Cloud Messaging, REST APIs, Dio, Isar, SharedPreferences">
 
 **Design**
 
-<img src="https://img.shields.io/badge/Figma-1a2334?style=flat-square&logo=figma&logoColor=F24E1E&labelColor=0d1320" alt="Figma"> <img src="https://img.shields.io/badge/Photoshop-1a2334?style=flat-square&logo=adobephotoshop&logoColor=31A8FF&labelColor=0d1320" alt="Photoshop"> <img src="https://img.shields.io/badge/UI_/_UX-1a2334?style=flat-square&labelColor=0d1320" alt="UI and UX">
+<img src="https://github.com/user-attachments/assets/e3dd6e59-fc96-4196-8636-e33ffd14bc13" width="230" alt="Figma, Photoshop, UI and UX">
 
 <h2><img src="https://github.com/user-attachments/assets/9fceac12-f9ce-4a97-8398-fe5ef5c5fcb0" width="22" height="22" alt=""> Featured work</h2>
 
